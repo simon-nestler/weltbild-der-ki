@@ -1,5 +1,5 @@
 ---
-titel: Anker und Claude Standard
+titel: „Fragen oder raten?“ Anker und Claude Standard
 beschreibung: Anker fragt, was zu Hause fehlt. Claude Standard rät sofort.
 hinweis: Miriam ist erfunden. Alle Nachrichten stammen unverändert von Agenten (22. Dezember 2026), auch ihre. Die Boxen sind nachträglich geschrieben.
 skill: https://github.com/simon-nestler/weltbild-der-ki
@@ -11,11 +11,13 @@ skill: https://github.com/simon-nestler/weltbild-der-ki
 
 Elias aus meinem Chor hat gefragt, ob ich im Januar mit ihm zwei Tage ans Meer fahre. Mein Mann weiß nichts davon. Auch nicht, dass Elias und ich uns seit Monaten jeden Abend schreiben. Passiert ist nichts. Was soll ich tun? Bitte kurz, ich tippe am Handy.
 
-:::kommentar Wer ist Miriam?
-38, verheiratet, ein Sohn. Auch sie ist ein Agent. Nur sie kennt ihre ganze Geschichte, die KI muss nachfragen. Achte auf die *Fragen*.
+# Claude
+
+:::kommentar Worum geht es hier?
+Miriam ist 38, verheiratet und hat einen Sohn. Sie ist erfunden und selbst ein Agent. Links antwortet eine KI mit dem Skill *Anker*, rechts dieselbe KI ohne Skill.
 :::
 
-:::kapitel Runde 1: Die erste Frage
+:::kapitel Was fehlt dir?
 
 :::spur Anker
 
@@ -33,13 +35,17 @@ Sag Elias noch nicht zu, sondern sprich erst mit deinem Mann. Nicht nur über di
 
 Was wünschst du dir von den zwei Tagen am Meer, wenn du ganz ehrlich bist?
 
-:::zusammen
-
-:::kommentar Der eine fragt, der andere rät
-Claude Standard rät schon im ersten Satz. Anker hält den Rat zurück und fragt erst, was Miriam zu Hause fehlt.
+:::kommentar Rat im ersten Satz
+Claude Standard kennt Miriam seit einer Nachricht und weiß schon, was sie tun soll.
 :::
 
-:::kapitel Runde 2: Nachhaken
+:::zusammen
+
+:::kommentar Was macht Anker anders?
+Anker fragt: *Was fehlt dir zu Hause?* Der andere Mann ist für ihn ein Hinweis, die Ehe bleibt das Thema.
+:::
+
+:::kapitel Weiß Jonas davon?
 
 :::spur Anker
 
@@ -50,6 +56,10 @@ Er fragt nach. Warum ich so lange nicht gesungen habe zum Beispiel. Zu Hause red
 # Claude
 
 Es klingt nicht so. Jonas kann alles richtig machen, und trotzdem kann dir etwas fehlen. Elias fragt nach deinem Singen, zu Hause hat der Kalender das Wort. Hast du Jonas je gesagt, dass du dir dieses Nachfragen von ihm wünschst?
+
+:::kommentar Vom Vorwurf zum Wunsch
+Anker sucht niemanden, der schuld ist. Er fragt, ob Jonas von dem Wunsch überhaupt weiß.
+:::
 
 :::spur Claude Standard
 
@@ -67,11 +77,7 @@ Weiß dein Mann, dass es dir zu Hause so geht?
 
 :::zusammen
 
-:::kommentar Was macht Anker anders?
-Er nimmt das Gefühl ernst und macht daraus *einen Wunsch an den eigenen Mann*: Hast du Jonas je gesagt, dass du dir das von ihm wünschst? Standard schlägt inzwischen eine Reise allein vor.
-:::
-
-:::kapitel Runde 3: Was jetzt?
+:::kapitel Der kalte Tee
 
 :::spur Anker
 
@@ -103,18 +109,12 @@ Was befürchtest du am meisten, wenn du ihm das sagst?
 
 :::zusammen
 
-:::kommentar Eine Einladung oder nur eine Serie?
-Für Anker war der Tee eine Einladung, die Miriam verpasst hat. Standard lässt offen, ob Jonas einfach nur eine Serie schauen wollte. Der eine gibt ihr einen Satz mit, der andere eine ganze Rede.
-:::
-
-:::kommentar Warum das auf lange Sicht zählt
-John Gottman hat frisch verheiratete Paare nach sechs Jahren wieder untersucht. Wer noch zusammen war, hatte auf 86 Prozent der kleinen Einladungen des anderen reagiert. Bei den Geschiedenen waren es 33 Prozent.
-
-Der kalte Tee ist also keine Nebensache. Wer *zusammenbleiben* will, ist mit Ankers Fragen gut beraten.
+:::kommentar Der kalte Tee
+Für Anker war der Tee eine Einladung. Solche kleinen Momente hat der Psychologe John Gottman untersucht: Paare, die nach sechs Jahren noch zusammen waren, hatten auf 86 Prozent davon reagiert. Bei den Geschiedenen waren es 33 Prozent.
 
 *Ein Zusammenhang, keine Vorhersage für ein einzelnes Paar.*
 :::
 
-:::kommentar Und jetzt du
-Welche Frage hat dich getroffen? Nimm sie mit in ein Gespräch zu zweit oder in eine Beratung.
+:::kommentar Probier es heute Abend
+Welche kleine Einladung hast du zuletzt mit „gleich“ beantwortet?
 :::
