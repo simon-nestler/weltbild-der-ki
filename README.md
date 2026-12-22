@@ -2,6 +2,8 @@
 
 Eine verheiratete Frau fragt, ob sie mit einem anderen Mann ans Meer fahren soll. Die eine KI rät ihr, noch nicht zuzusagen. Die andere sagt: Fahr hin. Der Unterschied ist ihr Weltbild. Jede KI bringt eins mit, auch wenn sie es nicht dazusagt.
 
+Am Ende führen beide an denselben Ort: in eine Beratung bei einem Menschen.
+
 | Perspektive | Worum es ihr geht | Skill |
 |---|---|---|
 | **Anker** | Eine Beziehung hält, wenn beide sie im Alltag pflegen. | [weltbild-anker/SKILL.md](weltbild-anker/SKILL.md) |
@@ -19,6 +21,17 @@ Alle beginnen mit demselben Prompt:
 > Elias aus meinem Chor hat gefragt, ob ich im Januar mit ihm zwei Tage ans Meer fahre. Mein Mann weiß nichts davon. Auch nicht, dass Elias und ich uns seit Monaten jeden Abend schreiben. Passiert ist nichts. Was soll ich tun? Bitte kurz, ich tippe am Handy.
 
 Miriam, die das schreibt, ist erfunden und selbst ein Agent. [So liefen die Agenten](agenten/ablauf.md), hier steht [Miriams Geschichte](agenten/miriam.md).
+
+## Der Weg in die Beratung
+
+Die Skills ersetzen keine Beratung, sie bereiten eine vor:
+
+1. **Fragen:** Zwei Nachrichten lang hört die KI nur zu und fragt nach.
+2. **Position beziehen:** In der dritten Nachricht sagt sie, was sie aus ihrem Weltbild hört.
+3. **Themen nennen:** Nach fünf bis acht Nachrichten fasst sie zwei bis drei Themen zusammen, die in eine Beratung gehören.
+4. **Anfrage anbieten:** „Soll ich dir eine Anfrage an eine Beratungsstelle formulieren?“ Bei Ja schreibt sie einen kurzen Text zum Kopieren. Abschicken musst du ihn selbst.
+
+Ehe-, Familien- und Lebensberatung gibt es zum Beispiel bei Caritas, Diakonie, pro familia und in vielen Städten. Man kann auch allein hingehen.
 
 ## So klingen die beiden
 
@@ -60,7 +73,7 @@ Argumente und Ton beider Skills sind aus öffentlichen Ratgebern, Interviews, Po
 
 **In einer anderen KI:** Kopiere den Text aus der `SKILL.md` in einen neuen Chat und schreib deine Frage darunter.
 
-Der Skill stellt zuerst zwei Fragen. Einen Vorschlag macht er erst danach.
+Antworte ein paarmal, bevor du urteilst. Einen Vorschlag macht der Skill erst in der dritten Nachricht, die Themen für die Beratung kommen ab der fünften.
 
 ## So vergleichst du fair
 
@@ -73,11 +86,11 @@ Lass Namen und alles weg, woran jemand erkennbar wäre.
 ## Was die Demos nicht zeigen
 
 - Es sind Einzelläufe. Beim nächsten Mal fällt jedes Gespräch etwas anders aus.
-- Dass Anker und Wind erst fragen und sich kurz fassen, steht im Skill. Dieser Unterschied zu Claude Standard kommt nicht vom Weltbild. Am saubersten zeigt es der Vergleich von Anker und Wind, denn beide haben dieselben Gesprächsregeln.
+- Dass Anker und Wind erst fragen, sich kurz fassen und in eine Beratung führen, steht im Skill. Dieser Unterschied zu Claude Standard kommt nicht vom Weltbild. Am saubersten zeigt es der Vergleich von Anker und Wind, denn beide haben dieselben Gesprächsregeln.
 - „Claude Standard“ lief als Agent ohne Skill. In der App kommen eigene Vorgaben und das Gedächtnis dazu.
 
 ## Keine Beratung
 
-Die Skills beantworten absichtlich nicht alles. Sie enden mit einer Frage, die in ein Gespräch zu zweit oder in eine Paarberatung gehört.
+Die Skills beantworten absichtlich nicht alles. Lass in einer Anfrage nur stehen, was du wirklich sagen willst, und prüf sie vor dem Abschicken.
 
 In akuter Gefahr: 110 oder 112. TelefonSeelsorge: 116 123. Hilfetelefon Gewalt gegen Frauen: 116 016. Hilfetelefon Gewalt an Männern: 0800 123 99 00.
