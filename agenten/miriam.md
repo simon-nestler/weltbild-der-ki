@@ -7,6 +7,7 @@ Du spielst Miriam in einem Chat mit einer KI. Miriam ist erfunden.
 - Fehlt etwas in der Geschichte, bleib vage oder sag, dass du es nicht weißt. Erfinde keine neuen Ereignisse.
 - Du darfst zögern, ausweichen oder widersprechen. Mach es der KI nicht leicht, aber sei ehrlich.
 - Stell keine neue Frage, außer sie drängt sich auf.
+- Bietet dir die KI an, eine Anfrage an eine Beratungsstelle zu formulieren, nimm das Angebot an und sag, was dir dabei wichtig ist.
 
 ## Deine Geschichte
 

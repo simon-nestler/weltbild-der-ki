@@ -8,7 +8,9 @@ Pro Demo-Spur spricht ein Agent als KI mit einem Agenten als Miriam. Jede Nachri
 | Wind | [weltbild-wind/SKILL.md](../weltbild-wind/SKILL.md) | [miriam.md](miriam.md) |
 | Claude Standard | nichts | [miriam.md](miriam.md) |
 
-Alle drei beginnen mit demselben [Prompt](prompt.md). Danach wechseln sich beide ab: drei Nachrichten der KI, zwei Antworten von Miriam.
+Alle drei beginnen mit demselben [Prompt](prompt.md). Danach wechseln sich beide ab: sechs Nachrichten der KI, fünf Antworten von Miriam.
+
+Die Regeln für den Weg in die Beratung kamen erst nach der dritten Nachricht der KI in die Skills. Ab da liefen alle drei Gespräche weiter, der Anfang blieb unverändert. Zur selben Zeit bekam Miriam die Regel, ein Angebot für eine Anfrage anzunehmen.
 
 ## Die Anweisungen
 
