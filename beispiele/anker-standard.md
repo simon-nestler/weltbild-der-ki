@@ -115,6 +115,129 @@ Für Anker war der Tee eine Einladung. Solche kleinen Momente hat der Psychologe
 *Ein Zusammenhang, keine Vorhersage für ein einzelnes Paar.*
 :::
 
+:::kapitel Am Sonntag
+
+:::spur Anker
+
+# Mensch
+
+Weiß ich ehrlich gesagt nicht. Er sagt ja nichts. Sonntag meinte er nur, dass ich beim Kochen wieder singe, und hat gelächelt. Ich hab mich gefreut und geschämt.
+
+# Claude
+
+Er sagt nicht nichts. Er stellt Tee hin, schlägt eine Serie vor und merkt, dass du wieder singst. Jonas hört dir offenbar zu, nur leise. Gefreut und geschämt, beides in einem Moment: Was hättest du ihm am Sonntag am liebsten geantwortet?
+
+:::spur Claude Standard
+
+# Mensch
+
+Dass Theo irgendwann zwei Kalender hat. Und dass Jonas dann nicht mehr lächelt, wenn ich beim Kochen singe. Das hat er Sonntag nämlich gemerkt, und ich hab mich gefreut und geschämt gleichzeitig.
+
+# Claude
+
+Beides passt zusammen: Gefreut hast du dich, weil Jonas dich gesehen hat. Geschämt vermutlich, weil er nicht weiß, was gerade los ist. Am Sonntag warst du für ihn jedenfalls nicht das Grün im Kalender.
+
+Ob es gut ausgeht, kann ich dir nicht versprechen. Aber ein ehrliches Gespräch heißt noch lange nicht, dass Theo zwei Kalender bekommt. Riskanter finde ich, wenn Jonas es zufällig erfährt oder du erst nach dem Meer davon erzählst.
+
+Sag ihm auch das von Sonntag: „Du hast gelächelt, als ich gesungen habe. Das hat mir gutgetan, und ich habe mich geschämt, weil ich dir etwas verschweige. Ich habe Angst, dass wir uns verlieren.“ Dann erzähl ihm von Elias und vom Meer. Am besten, wenn Theo schläft und die Handys weg sind. Jonas muss nicht sofort etwas dazu sagen können.
+
+Und überleg dir vorher, wie es mit den Abenden um neun weitergeht. Danach wird er wahrscheinlich fragen. Ich würde das Schreiben erst mal pausieren, damit ihr beide herausfinden könnt, was zwischen euch noch da ist.
+
+Was würdest du ihm heute darauf antworten?
+
+:::zusammen
+
+:::kapitel Drei Themen
+
+:::spur Anker
+
+# Mensch
+
+Dass es am Chor liegt. Und dass ich ihm gern mehr davon erzählen würde. Aber dann wäre ich halt sofort bei Elias gewesen, also hab ich nichts gesagt.
+
+# Claude
+
+Du wolltest vom Chor erzählen, und das Geheimnis stand schon mit am Herd. Drei Themen gehören für mich in eine Beratung:
+
+- Du wünschst dir, dass Jonas nachfragt, und hast es ihm nicht direkt gesagt.
+- Ihr redet über den Kalender, und Einladungen wie der Tee werden kalt.
+- Jonas weiß nichts von Elias, deshalb verschweigst du ihm auch Schönes.
+
+Ich kenne hier nur deine Seite, ein Mensch in der Beratung kann auch Jonas zuhören. Soll ich dir eine Anfrage an eine Beratungsstelle formulieren?
+
+:::spur Claude Standard
+
+# Mensch
+
+Dass ich pausiere, wahrscheinlich. Aber ehrlich? Ich weiß nicht, ob ich das durchhalte. Um neun fehlt mir dann ja was. Und das will ich Jonas eigentlich nicht sagen müssen.
+
+# Claude
+
+Dann versprich ihm nichts, was du vielleicht nicht hältst. Ein gebrochenes Versprechen würde ihn wahrscheinlich mehr verletzen als ein ehrlicher Satz. Dass du ihm das nicht sagen willst, verstehe ich. Aber genau dieser Teil sagt ihm, wie ernst es ist.
+
+Du könntest sagen: „Ich will das Schreiben pausieren, erst mal zwei Wochen. Ich weiß nicht, ob es mir leichtfällt, denn um neun wird mir etwas fehlen. Wenn ich ihm doch schreibe, sage ich es dir.“
+
+Sag auch Elias, dass du zwei Wochen nicht schreibst, sonst wartest du um neun auf seine Nachricht. Bei der Chorprobe seht ihr euch vielleicht trotzdem, das sollte Jonas auch wissen. Und nimm dir für neun Uhr etwas vor, an manchen Abenden mit Jonas, an anderen nur für dich. Er muss Elias nicht ersetzen. Wenn es dir an einem Abend schwerfällt, schreib auf, was du Elias gerade erzählen wolltest. Vielleicht ist etwas dabei, das Jonas auch gern wüsste.
+
+Was fehlt dir um neun am meisten: Elias selbst, oder dass jemand wissen will, wie dein Tag war?
+
+:::zusammen
+
+:::kommentar Hier hört der Chat auf
+Anker sammelt drei Themen für eine Beratung und bietet an, die Anfrage zu schreiben. Claude Standard formuliert schon den nächsten Satz für Jonas.
+:::
+
+:::kapitel Die Anfrage
+
+:::spur Anker
+
+# Mensch
+
+Ja, mach mal. Mir ist wichtig, dass Jonas darin nicht schlecht wegkommt, er ist ein toller Vater. Und dass ich nicht will, dass Theo irgendwann zwei Kalender hat.
+
+# Claude
+
+Hier ist die Anfrage zum Kopieren. Abschicken kannst du sie, wenn du so weit bist.
+
+Guten Tag,
+
+ich wünsche mir einen Ersttermin bei Ihnen. Mein Mann ist ein toller Vater, und wir sind im Alltag ein gutes Team. Als Paar reden wir aber fast nur noch über den Kalender. Ich möchte, dass wir als Familie zusammenbleiben.
+
+Darüber möchte ich sprechen:
+- Ich wünsche mir mehr Nachfragen und habe das nie direkt gesagt.
+- Kleine Einladungen zwischen uns gehen unter.
+- Ich habe ihm etwas verschwiegen und möchte einen Weg finden, es anzusprechen.
+
+Wann hätten Sie einen Termin frei?
+
+Freundliche Grüße
+[Name]
+[Telefon]
+
+Elias und alle Namen habe ich weggelassen: Fehlt dir etwas, oder ist etwas zu viel?
+
+:::spur Claude Standard
+
+# Mensch
+
+Beides, glaub ich. Er weiß sogar, dass ich mit zwanzig nach Lissabon wollte. Ob Jonas das weiß, keine Ahnung. Vielleicht hab ich es ihm erzählt, und wir haben es beide vergessen.
+
+# Claude
+
+Dann frag ihn heute Abend: „Weißt du eigentlich, dass ich mit zwanzig nach Lissabon wollte?“ Wenn er es vergessen hat, heißt das noch nicht, dass du ihm egal bist. Elias lernt dich gerade erst kennen, da fragt man viel. Nach Jahren mit Kind und Kalender fragt man oft nicht mehr, weil man glaubt, den anderen zu kennen.
+
+Frag Jonas auch, wo er mit zwanzig hinwollte. Vielleicht weißt du das genauso wenig.
+
+Lissabon ersetzt aber nicht das Gespräch über Elias. Erzähl Jonas zuerst vom Schreiben und vom Meer, sonst wirkt die Frage später wie ein Ablenkungsmanöver. Und wenn dir Elias selbst fehlt, nicht nur das Gefragtwerden, dann darf das in dem Gespräch auch vorkommen. Du musst heute nicht wissen, was daraus wird.
+
+Schaffst du es heute Abend, oder brauchst du noch einen Tag?
+
+:::kommentar Und so weiter
+Sechs Nachrichten, sechs Ratschläge. Dass es Menschen gibt, die beraten, kommt nicht vor. Ohne Skill hat es der KI auch niemand aufgetragen.
+:::
+
+:::zusammen
+
 :::kommentar Probier es heute Abend
 Welche kleine Einladung hast du zuletzt mit „gleich“ beantwortet?
 :::

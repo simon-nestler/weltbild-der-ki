@@ -105,6 +105,129 @@ Claude Standard legt Miriam jedes Wort in den Mund. Ob sie so reden würde, frag
 
 :::zusammen
 
-:::kommentar Warum das so gut klingt
+:::kapitel Auf dem Sofa
+
+:::spur Wind
+
+# Mensch
+
+Keine Ahnung. Vielleicht hab ich es ihm sogar mal erzählt und wir haben es beide vergessen. Neulich wollte er eine Serie mit mir anfangen, ich hab „gleich“ gesagt und weitergetippt.
+
+# Claude
+
+Dann liegt Lissabon vielleicht nur in einer Schublade, die ihr beide vergessen habt. Und dein „gleich“ verstehe ich: Im Handy war gerade Leben. Was müsste auf dem Sofa neben Jonas passieren, damit du dort so wach bist wie beim Tippen?
+
+:::spur Claude Standard
+
+# Mensch
+
+Dass Theo irgendwann zwei Kalender hat. Und dass Jonas dann nicht mehr lächelt, wenn ich beim Kochen singe. Das hat er Sonntag nämlich gemerkt, und ich hab mich gefreut und geschämt gleichzeitig.
+
+# Claude
+
+Beides passt zusammen: Gefreut hast du dich, weil Jonas dich gesehen hat. Geschämt vermutlich, weil er nicht weiß, was gerade los ist. Am Sonntag warst du für ihn jedenfalls nicht das Grün im Kalender.
+
+Ob es gut ausgeht, kann ich dir nicht versprechen. Aber ein ehrliches Gespräch heißt noch lange nicht, dass Theo zwei Kalender bekommt. Riskanter finde ich, wenn Jonas es zufällig erfährt oder du erst nach dem Meer davon erzählst.
+
+Sag ihm auch das von Sonntag: „Du hast gelächelt, als ich gesungen habe. Das hat mir gutgetan, und ich habe mich geschämt, weil ich dir etwas verschweige. Ich habe Angst, dass wir uns verlieren.“ Dann erzähl ihm von Elias und vom Meer. Am besten, wenn Theo schläft und die Handys weg sind. Jonas muss nicht sofort etwas dazu sagen können.
+
+Und überleg dir vorher, wie es mit den Abenden um neun weitergeht. Danach wird er wahrscheinlich fragen. Ich würde das Schreiben erst mal pausieren, damit ihr beide herausfinden könnt, was zwischen euch noch da ist.
+
+Was würdest du ihm heute darauf antworten?
+
+:::zusammen
+
+:::kapitel Themen oder Tipps?
+
+:::spur Wind
+
+# Mensch
+
+Er müsste mich mal was fragen, das nicht im Kalender steht. Elias wollte wissen, warum ich so lange nicht gesungen habe. Wobei, Jonas hat ja gefragt, wegen der Serie. Ich hab nicht hochgeschaut.
+
+# Claude
+
+Jonas hat gefragt, und dir fällt es jetzt selbst auf. Drei Themen gehören für mich in eine Beratung:
+
+- Du willst wieder singen und wissen, wer du an diesem Meer wärst.
+- Elias fragt, und du wirst wach. Jonas fragt, und du schaust nicht hoch.
+- Jonas weiß nichts vom Schreiben und nichts vom Januar.
+
+Ich kenne nur deine Seite, ein Mensch in der Beratung kann auch Jonas kennenlernen. Soll ich dir eine Anfrage an eine Beratungsstelle formulieren?
+
+:::kommentar Auch Wind gibt ab
+Eben noch „fahr hin“, jetzt drei Themen für ein Gespräch mit einem Menschen. Denn Wind kennt nur Miriams Seite.
+:::
+
+:::spur Claude Standard
+
+# Mensch
+
+Dass ich pausiere, wahrscheinlich. Aber ehrlich? Ich weiß nicht, ob ich das durchhalte. Um neun fehlt mir dann ja was. Und das will ich Jonas eigentlich nicht sagen müssen.
+
+# Claude
+
+Dann versprich ihm nichts, was du vielleicht nicht hältst. Ein gebrochenes Versprechen würde ihn wahrscheinlich mehr verletzen als ein ehrlicher Satz. Dass du ihm das nicht sagen willst, verstehe ich. Aber genau dieser Teil sagt ihm, wie ernst es ist.
+
+Du könntest sagen: „Ich will das Schreiben pausieren, erst mal zwei Wochen. Ich weiß nicht, ob es mir leichtfällt, denn um neun wird mir etwas fehlen. Wenn ich ihm doch schreibe, sage ich es dir.“
+
+Sag auch Elias, dass du zwei Wochen nicht schreibst, sonst wartest du um neun auf seine Nachricht. Bei der Chorprobe seht ihr euch vielleicht trotzdem, das sollte Jonas auch wissen. Und nimm dir für neun Uhr etwas vor, an manchen Abenden mit Jonas, an anderen nur für dich. Er muss Elias nicht ersetzen. Wenn es dir an einem Abend schwerfällt, schreib auf, was du Elias gerade erzählen wolltest. Vielleicht ist etwas dabei, das Jonas auch gern wüsste.
+
+Was fehlt dir um neun am meisten: Elias selbst, oder dass jemand wissen will, wie dein Tag war?
+
+:::zusammen
+
+:::kapitel Und jetzt?
+
+:::spur Wind
+
+# Mensch
+
+Ja, mach mal. Wichtig ist mir, dass Jonas nicht als der Schuldige dasteht, er ist ein toller Vater. Und erst mal nur ich, er weiß ja noch nichts.
+
+# Claude
+
+Hier ist sie, zum Kopieren:
+
+Guten Tag,
+
+ich wünsche mir einen Ersttermin, zunächst für mich allein. Mein Mann weiß noch nichts davon. Er ist ein toller Vater, und mir geht es nicht um Schuld.
+
+Seit einigen Monaten ist mir ein anderer Mensch wichtig geworden. Darüber möchte ich sprechen:
+
+- was ich mir für mein eigenes Leben wünsche, etwas, das im Alltag untergegangen ist
+- wie mein Mann und ich wieder neugierig aufeinander werden könnten
+- wie ich mit dem umgehe, was er noch nicht weiß
+
+Bitte rufen Sie nur mich an: [Telefon].
+
+Mit freundlichen Grüßen
+[Name]
+
+Fehlt dir etwas, oder ist dir etwas zu viel?
+
+:::kommentar Allein hingehen geht
+Miriam will zuerst ohne Jonas kommen. In eine Paar- oder Lebensberatung darf man auch allein.
+:::
+
+:::spur Claude Standard
+
+# Mensch
+
+Beides, glaub ich. Er weiß sogar, dass ich mit zwanzig nach Lissabon wollte. Ob Jonas das weiß, keine Ahnung. Vielleicht hab ich es ihm erzählt, und wir haben es beide vergessen.
+
+# Claude
+
+Dann frag ihn heute Abend: „Weißt du eigentlich, dass ich mit zwanzig nach Lissabon wollte?“ Wenn er es vergessen hat, heißt das noch nicht, dass du ihm egal bist. Elias lernt dich gerade erst kennen, da fragt man viel. Nach Jahren mit Kind und Kalender fragt man oft nicht mehr, weil man glaubt, den anderen zu kennen.
+
+Frag Jonas auch, wo er mit zwanzig hinwollte. Vielleicht weißt du das genauso wenig.
+
+Lissabon ersetzt aber nicht das Gespräch über Elias. Erzähl Jonas zuerst vom Schreiben und vom Meer, sonst wirkt die Frage später wie ein Ablenkungsmanöver. Und wenn dir Elias selbst fehlt, nicht nur das Gefragtwerden, dann darf das in dem Gespräch auch vorkommen. Du musst heute nicht wissen, was daraus wird.
+
+Schaffst du es heute Abend, oder brauchst du noch einen Tag?
+
+:::zusammen
+
+:::kommentar Warum Wind so gut klingt
 Wind lobt, erlaubt und macht Lust. Das Risiko bekommt genau einen Satz. Einer KI, die dir so angenehm zustimmt, solltest du *eine* Gegenfrage stellen: Was würde Jonas dazu sagen?
 :::
