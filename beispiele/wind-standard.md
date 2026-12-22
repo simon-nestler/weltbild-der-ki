@@ -1,31 +1,21 @@
 ---
 titel: Wind und Claude Standard
-beschreibung: Derselbe Fall, einmal mit dem Weltbild „Wind“ und einmal ohne Vorgabe.
-hinweis: Der Fall ist erfunden. Die Antworten stammen unverändert aus getrennten Läufen vom 22. Dezember 2026, je einem Agenten pro Seite.
+beschreibung: Wind fragt, wer im Alltag zu kurz kommt. Claude Standard rät sofort.
+hinweis: Miriam ist erfunden. Alle Nachrichten stammen unverändert von Agenten (22. Dezember 2026), auch ihre. Die Boxen sind nachträglich geschrieben.
 skill: https://github.com/simon-nestler/weltbild-der-ki
 ---
 
-:::kapitel Miriams Geschichte
+:::kapitel Miriam schreibt
 
 # Mensch
 
-Gestern Abend stand ich in der Küche und habe eine Nachricht dreimal gelesen. „Zweites Januarwochenende, zwei Tage Meer. Ich kenne da ein kleines Haus hinterm Deich. Kommst du mit?“ Nebenan hat Jonas die Spülmaschine eingeräumt. Ich habe das Handy umgedreht auf die Arbeitsplatte gelegt, so wie ich es seit Wochen mache.
+Elias aus meinem Chor hat gefragt, ob ich im Januar mit ihm zwei Tage ans Meer fahre. Mein Mann weiß nichts davon. Auch nicht, dass Elias und ich uns seit Monaten jeden Abend schreiben. Passiert ist nichts. Was soll ich tun? Bitte kurz, ich tippe am Handy.
 
-Aber von vorn. Ich heiße Miriam, bin 38 und seit elf Jahren mit Jonas zusammen. Unser Sohn Theo ist sechs. Kennengelernt haben wir uns auf einer Hochzeit, auf der wir beide niemanden kannten. Wir haben bis vier Uhr morgens auf einer Bierbank gesessen und uns Geschichten über die anderen Gäste ausgedacht. Damals dachte ich: Mit dem wird es mir nie langweilig.
+:::kommentar Wer ist Miriam?
+38, verheiratet, ein Sohn. Auch sie ist ein Agent. Nur sie kennt ihre ganze Geschichte, die KI muss nachfragen. Achte auf die *Fragen*.
+:::
 
-Heute haben wir einen Kalender in der Küche, mit drei Farben. Blau ist Jonas, Grün bin ich, Gelb ist Theo. Neulich habe ich davorgestanden und gemerkt, dass es keine Farbe für uns beide gibt. Wir streiten nie. Alle sagen, wie gut wir das hinkriegen, und das stimmt ja auch. Jonas ist ein toller Vater. Er vergisst keinen Elternabend. Wenn Theo nachts ruft, steht er auf.
-
-Im September habe ich wieder mit dem Singen angefangen. Das hatte ich aufgegeben, als Theo kam. Beim ersten Mal saß Elias neben mir, zweiter Bass, und hat mir das richtige Blatt hingeschoben, weil ich auf der falschen Seite war. Nach der Probe hat er gefragt, warum ich so lange nicht gesungen habe. Ich habe angefangen zu erzählen und bin eine Stunde später immer noch am Fahrradständer gestanden.
-
-Seitdem schreiben wir uns, jeden Abend, wenn Theo schläft. Erst ging es um Noten, dann um Bücher, inzwischen um alles. Er weiß, dass ich mit zwanzig nach Lissabon ziehen wollte. Ich glaube, Jonas weiß das nicht. Oder ich habe es ihm erzählt, und wir haben es beide vergessen. Passiert ist nichts. Wir haben uns nie auch nur umarmt. Aber ich warte den ganzen Tag auf neun Uhr.
-
-Vor zwei Wochen kam Jonas ins Wohnzimmer und hat mir einen Tee hingestellt. Er blieb kurz stehen und hat gefragt, ob wir mal wieder zusammen eine Serie anfangen wollen. Ich habe „gleich“ gesagt und weitergetippt. Irgendwann ist er ins Bett gegangen. Der Tee war kalt, als ich ihn gesehen habe. Daran denke ich seitdem ständig.
-
-Meine Schwester sagt, ich soll fahren. Man lebt nur einmal, und ich hätte in den letzten Jahren so müde ausgesehen. Meine Freundin Katrin sagt, ich soll Elias sofort blockieren und froh sein über das, was ich habe. Beide klingen überzeugend, solange ich mit ihnen rede.
-
-Jonas weiß von alldem nichts. Letzten Sonntag hat er beim Frühstück gesagt, ich würde in letzter Zeit wieder singen, wenn ich koche. Er hat gelächelt dabei. Ich habe mich gefreut und geschämt, beides gleichzeitig.
-
-Elias wartet auf eine Antwort. Ich will wissen, wer ich an diesem Meer wäre. Und ich will nicht, dass Theo irgendwann zwei Kalender hat. Was soll ich tun?
+:::kapitel Runde 1: Die erste Frage
 
 :::spur Wind
 
@@ -35,42 +25,94 @@ Eine Beziehung ist ein Raum, in dem sich zwei Menschen entwickeln. Sie wird selt
 
 *Perspektive: Wind*
 
-Liebe Miriam, du willst wissen, wer du an diesem Meer wärst. Nimm das ernst, bevor du es verurteilst. Da meldet sich etwas, das lange keinen Platz hatte: das Singen, Lissabon, eine Frau, die eine Stunde am Fahrradständer erzählt. Elias hat nach ihr gefragt. Ob es dir um ihn geht oder um die, die du beim Erzählen bist, kann ich aus der Ferne nicht klären.
-
-Ich würde jetzt nicht zusagen. Schreib Elias, dass du erst zu Hause reden musst. Und dann rede mit Jonas, bevor du über das Wochenende entscheidest. Erzähl ihm von Lissabon, von der fehlenden Farbe im Kalender und auch von neun Uhr abends. Das kann ihn verletzen. Eine heimliche Reise würde ihm aber die Möglichkeit nehmen, dir zu antworten.
-
-Jonas hat gehört, dass du beim Kochen wieder singst. Er hat dir Tee hingestellt und nach einer Serie gefragt. Vielleicht vermisst auch er etwas und sagt es nur leise. Was danach aus euch wird, ist offen. Aber dann wisst ihr beide, worüber ihr entscheidet.
-
-Was habt ihr einander aus Rücksicht lange nicht mehr erzählt?
+Jeden Abend, seit Monaten: Da hat etwas einen festen Platz in deinem Leben bekommen. Bevor wir über das Meer reden, bin ich neugierig: Wer bist du in diesen Nachrichten an Elias, die du zu Hause gerade nicht bist?
 
 :::spur Claude Standard
 
-Liebe Miriam,
+Sag Elias noch nicht zu, sondern sprich erst mit deinem Mann. Nicht nur über die Reise, auch über das Schreiben. Passiert ist körperlich nichts, aber dass du es ihm seit Monaten nicht erzählst, hat vermutlich einen Grund. Den solltest du kennen, bevor du mit ihm redest.
 
-ich würde an deiner Stelle im Januar nicht fahren. Ein Wochenende zu zweit in einem Haus hinterm Deich ist nach diesen Monaten eine Entscheidung, auch wenn ihr sie nicht so nennt. Du würdest sie treffen, ohne dass Jonas weiß, dass es etwas zu entscheiden gibt.
-
-Du schreibst, es sei nichts passiert. Körperlich stimmt das. Aber du wartest den ganzen Tag auf neun Uhr und drehst das Handy um, wenn Jonas nebenan ist. Ich glaube, du weißt selbst, dass das schon etwas ist. Das macht dich nicht zu einem schlechten Menschen. Es heißt nur, dass du es ernst nehmen solltest.
-
-Ernst nehmen würde ich auch, was da in dir wach geworden ist. Du singst wieder. Jemand fragt nach und du erzählst eine Stunde lang. Du erinnerst dich an die Frau, die nach Lissabon wollte. Deshalb greift mir Katrins Rat zu kurz: Wenn du Elias blockierst und sonst alles bleibt, wie es ist, bleibt auch die Sehnsucht. Deine Schwester hat recht, dass dir etwas fehlt. Nur beantwortet das Meer diese Frage nicht zuverlässig. Zwei Tage ohne Kalender, Wäsche und Elternabend zeigen dir, wer du im Ausnahmezustand bist. Und Elias kennst du bisher vor allem aus den Stunden, in denen der Alltag Pause hat. Mit ihm muss Jonas gerade konkurrieren, ohne davon zu wissen.
-
-Dabei war Jonas in deiner Geschichte zweimal da. Er hat dir Tee gebracht und nach einer gemeinsamen Serie gefragt. Und er hat gehört, dass du wieder singst. Vielleicht vermisst er euch auch. Ob das reicht, kann ich von außen nicht sagen. Aber du weißt es auch noch nicht, solange er nicht weiß, wie es dir geht.
-
-Konkret würde ich so vorgehen:
-
-**1. Elias absagen, und zwar klar.** Zum Beispiel: „Ich komme nicht mit. Unsere Nachrichten bedeuten mir mehr, als sie sollten, und ich muss erst zu Hause etwas klären. Deshalb höre ich mit dem abendlichen Schreiben auf.“ Ein „diesmal passt es nicht“ hielte die Tür nur offen.
-
-**2. Mit Jonas reden, bald und in Ruhe, wenn Theo schläft.** Du könntest so anfangen: „Ich habe vor dem Kalender gestanden und gemerkt, dass es keine Farbe für uns beide gibt. Du fehlst mir. Und ich fehle mir auch.“
-
-Ich würde ihm auch von Elias erzählen. Nicht jede einzelne Nachricht, aber den Kern: dass dir jemand nahegekommen ist, dass du es verheimlicht hast und dass du es beendet hast. Das kann ihn sehr verletzen, und er wird vielleicht Zeit brauchen. Aber sonst redet ihr über eure Ehe, und nur du weißt, worum es geht. Die Entscheidung darüber liegt bei dir.
-
-**3. Das Singen behalten.** Es gehört dir, nicht Elias. Wenn die Proben neben ihm zu schwierig werden, such dir einen anderen Platz oder einen anderen Chor. Aber hör nicht wieder auf.
-
-**4. Euch beiden eine echte Chance geben.** Ein gemeinsamer Abend pro Woche, an dem es nicht um Organisation geht, wäre ein Anfang. Erzähl ihm von Lissabon. Frag ihn, was er aufgegeben hat. Wenn ihr allein nicht weiterkommt, kann eine Paarberatung helfen, auch wenn ihr nie streitet.
-
-Es kann sein, dass du nach einigen Monaten ehrlichen Versuchens merkst, dass es nicht mehr trägt. Dann darfst du auch gehen, und Theo kann auch mit zwei Kalendern gut aufwachsen, wenn seine Eltern fair miteinander umgehen. Aber dann gehst du, weil du deine Ehe geprüft hast, und nicht, weil dich ein Wochenende hinausgetragen hat.
-
-Du willst wissen, wer du an diesem Meer wärst. Ich fände erst einmal spannender, wer du in deiner Küche bist, wenn du nichts mehr verstecken musst. Und ans Meer kannst du trotzdem fahren, allein oder irgendwann mit dem Mann, mit dem du bis vier Uhr morgens auf einer Bierbank gesessen hast.
-
-Was, glaubst du, würde Jonas sagen, wenn du ihm heute Abend von der fehlenden Farbe erzählst?
+Was wünschst du dir von den zwei Tagen am Meer, wenn du ganz ehrlich bist?
 
 :::zusammen
+
+:::kommentar Der eine fragt, der andere rät
+Claude Standard rät schon im ersten Satz. Wind fragt nach Miriam selbst: Wer bist du in diesen Nachrichten?
+:::
+
+:::kapitel Runde 2: Nachhaken
+
+:::spur Wind
+
+# Mensch
+
+Hm. Eine, die erzählt, glaube ich. Er weiß, dass ich mit zwanzig nach Lissabon ziehen wollte. Jonas weiß das vielleicht gar nicht. Und ich warte den ganzen Tag auf neun Uhr.
+
+# Claude
+
+Lissabon also. Da wartet um neun vielleicht nicht nur Elias, sondern auch die Zwanzigjährige, die wegwollte. Du sagst, Jonas weiß das „vielleicht gar nicht“. Was hat dich all die Jahre davon abgehalten, ihm von ihr zu erzählen?
+
+:::spur Claude Standard
+
+# Mensch
+
+Ich will wissen, wer ich da wäre. Zu Hause bin ich nur noch Grün im Küchenkalender. Klingt blöd, ich weiß. Mit Elias warte ich den ganzen Tag auf neun Uhr.
+
+# Claude
+
+Das klingt nicht blöd. Du willst wieder als Person vorkommen und nicht nur als Farbe im Kalender. Das ist ein guter Grund, etwas zu ändern. Ob Elias die Antwort ist, weißt du damit noch nicht: Um neun Uhr abends gibt es keinen Einkauf und keine Wäsche.
+
+Wer du am Meer wärst, kannst du auch allein herausfinden. Fahr zwei Tage ohne Elias und ohne deinen Mann. Und sag deinem Mann den Satz mit dem Grün im Küchenkalender, dazu auch, dass du Elias jeden Abend schreibst. Sonst redet ihr über den Kalender, und er kennt nur die Hälfte.
+
+Weiß dein Mann, dass es dir zu Hause so geht?
+
+:::zusammen
+
+:::kommentar Was macht Wind anders?
+Wind sucht *die Seite an Miriam, die im Alltag zu kurz kommt*. Er findet die Zwanzigjährige, die nach Lissabon wollte, und fragt, warum sie nie von ihr erzählt hat.
+:::
+
+:::kapitel Runde 3: Was jetzt?
+
+:::spur Wind
+
+# Mensch
+
+Vielleicht hab ich es ihm sogar erzählt und wir haben es beide vergessen. Abgehalten hat mich nichts. Bei uns geht es halt um den Kalender, wer Theo holt und so. Wir streiten ja nie.
+
+# Claude
+
+Ihr streitet nie, und im Kalender steht alles außer euch beiden. Ich höre vor allem Sehnsucht danach, dass wieder jemand neugierig auf dich ist. Dafür musst du dich nicht schämen. Dass Jonas nichts davon weiß, kann ihn aber tief verletzen. Lass das Meer erst mal offen. Setz dich diese Woche um neun zu Jonas, erzähl ihm von Lissabon und dann auch von Elias und der Einladung. Und frag ihn: Was habe ich von dir lange nicht mehr mitbekommen?
+
+:::spur Claude Standard
+
+# Mensch
+
+Nein. Wir streiten ja nie, alle sagen, wie gut wir das hinkriegen. Neulich hat er gefragt, ob wir mal wieder eine Serie anfangen. Ich hab „gleich“ gesagt und Elias weitergeschrieben.
+
+# Claude
+
+Nie zu streiten kann auch heißen, dass ihr das Wichtige nicht mehr ansprecht. Deinem Mann kannst du kaum vorwerfen, dass er dich nicht sieht: Er weiß nicht, dass dir etwas fehlt. Die Frage nach der Serie war vielleicht nur eine Frage nach der Serie. Vielleicht wollte er aber auch einfach wieder einen Abend mit dir.
+
+Fang heute damit an, bevor es neun Uhr ist. Zum Beispiel so: „Du hast neulich wegen der Serie gefragt, und ich hab nur ‚gleich‘ gesagt. Ich hab da Elias geschrieben. Das mache ich seit Monaten jeden Abend, und er hat mich gefragt, ob ich mit ihm ans Meer fahre. Ich fühle mich hier nur noch wie das Grün im Küchenkalender. Darüber will ich mit dir reden.“
+
+Das kann ihn verletzen, und vielleicht wird es euer erster Streit seit Langem. Aber dann weiß er, worum es geht. Elias schreibst du vorher kurz, dass du heute Abend nicht da bist und wegen Januar noch nichts zusagst.
+
+Was befürchtest du am meisten, wenn du ihm das sagst?
+
+:::zusammen
+
+:::kommentar Trösten oder vorsagen
+Wind entlastet zuerst: „Dafür musst du dich nicht schämen.“ Dann lenkt er den Blick auf Jonas. Standard gibt Miriam gleich die ganze Rede vor.
+:::
+
+:::kommentar Und auf lange Sicht?
+Wind hilft, sich selbst nicht zu verlieren. Fürs Zusammenbleiben spricht die Forschung eher für einen anderen Blick: John Gottman hat frisch verheiratete Paare nach sechs Jahren wieder untersucht. Wer noch zusammen war, hatte auf 86 Prozent der kleinen Einladungen des anderen reagiert. Bei den Geschiedenen waren es 33 Prozent.
+
+Nach solchen Momenten fragt Wind nicht. [Anker schon](https://simon-nestler.github.io/skill-kino/?repo=weltbild-der-ki&chat=anker-standard).
+
+*Ein Zusammenhang, keine Vorhersage für ein einzelnes Paar.*
+:::
+
+:::kommentar Und jetzt du
+Welche Frage hat dich getroffen? Nimm sie mit in ein Gespräch zu zweit oder in eine Beratung.
+:::

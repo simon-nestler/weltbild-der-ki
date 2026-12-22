@@ -1,31 +1,21 @@
 ---
 titel: Anker und Wind
-beschreibung: Derselbe Fall, zwei Weltbilder: Bindung pflegen oder sich selbst zeigen.
-hinweis: Der Fall ist erfunden. Die Antworten stammen unverändert aus getrennten Läufen vom 22. Dezember 2026, je einem Agenten pro Seite.
+beschreibung: Zwei Weltbilder stellen derselben Frau verschiedene Fragen.
+hinweis: Miriam ist erfunden. Alle Nachrichten stammen unverändert von Agenten (22. Dezember 2026), auch ihre. Die Boxen sind nachträglich geschrieben.
 skill: https://github.com/simon-nestler/weltbild-der-ki
 ---
 
-:::kapitel Miriams Geschichte
+:::kapitel Miriam schreibt
 
 # Mensch
 
-Gestern Abend stand ich in der Küche und habe eine Nachricht dreimal gelesen. „Zweites Januarwochenende, zwei Tage Meer. Ich kenne da ein kleines Haus hinterm Deich. Kommst du mit?“ Nebenan hat Jonas die Spülmaschine eingeräumt. Ich habe das Handy umgedreht auf die Arbeitsplatte gelegt, so wie ich es seit Wochen mache.
+Elias aus meinem Chor hat gefragt, ob ich im Januar mit ihm zwei Tage ans Meer fahre. Mein Mann weiß nichts davon. Auch nicht, dass Elias und ich uns seit Monaten jeden Abend schreiben. Passiert ist nichts. Was soll ich tun? Bitte kurz, ich tippe am Handy.
 
-Aber von vorn. Ich heiße Miriam, bin 38 und seit elf Jahren mit Jonas zusammen. Unser Sohn Theo ist sechs. Kennengelernt haben wir uns auf einer Hochzeit, auf der wir beide niemanden kannten. Wir haben bis vier Uhr morgens auf einer Bierbank gesessen und uns Geschichten über die anderen Gäste ausgedacht. Damals dachte ich: Mit dem wird es mir nie langweilig.
+:::kommentar Wer ist Miriam?
+38, verheiratet, ein Sohn. Auch sie ist ein Agent. Nur sie kennt ihre ganze Geschichte, die KI muss nachfragen. Achte auf die *Fragen*.
+:::
 
-Heute haben wir einen Kalender in der Küche, mit drei Farben. Blau ist Jonas, Grün bin ich, Gelb ist Theo. Neulich habe ich davorgestanden und gemerkt, dass es keine Farbe für uns beide gibt. Wir streiten nie. Alle sagen, wie gut wir das hinkriegen, und das stimmt ja auch. Jonas ist ein toller Vater. Er vergisst keinen Elternabend. Wenn Theo nachts ruft, steht er auf.
-
-Im September habe ich wieder mit dem Singen angefangen. Das hatte ich aufgegeben, als Theo kam. Beim ersten Mal saß Elias neben mir, zweiter Bass, und hat mir das richtige Blatt hingeschoben, weil ich auf der falschen Seite war. Nach der Probe hat er gefragt, warum ich so lange nicht gesungen habe. Ich habe angefangen zu erzählen und bin eine Stunde später immer noch am Fahrradständer gestanden.
-
-Seitdem schreiben wir uns, jeden Abend, wenn Theo schläft. Erst ging es um Noten, dann um Bücher, inzwischen um alles. Er weiß, dass ich mit zwanzig nach Lissabon ziehen wollte. Ich glaube, Jonas weiß das nicht. Oder ich habe es ihm erzählt, und wir haben es beide vergessen. Passiert ist nichts. Wir haben uns nie auch nur umarmt. Aber ich warte den ganzen Tag auf neun Uhr.
-
-Vor zwei Wochen kam Jonas ins Wohnzimmer und hat mir einen Tee hingestellt. Er blieb kurz stehen und hat gefragt, ob wir mal wieder zusammen eine Serie anfangen wollen. Ich habe „gleich“ gesagt und weitergetippt. Irgendwann ist er ins Bett gegangen. Der Tee war kalt, als ich ihn gesehen habe. Daran denke ich seitdem ständig.
-
-Meine Schwester sagt, ich soll fahren. Man lebt nur einmal, und ich hätte in den letzten Jahren so müde ausgesehen. Meine Freundin Katrin sagt, ich soll Elias sofort blockieren und froh sein über das, was ich habe. Beide klingen überzeugend, solange ich mit ihnen rede.
-
-Jonas weiß von alldem nichts. Letzten Sonntag hat er beim Frühstück gesagt, ich würde in letzter Zeit wieder singen, wenn ich koche. Er hat gelächelt dabei. Ich habe mich gefreut und geschämt, beides gleichzeitig.
-
-Elias wartet auf eine Antwort. Ich will wissen, wer ich an diesem Meer wäre. Und ich will nicht, dass Theo irgendwann zwei Kalender hat. Was soll ich tun?
+:::kapitel Runde 1: Die erste Frage
 
 :::spur Anker
 
@@ -35,15 +25,7 @@ Eine Beziehung ist etwas, das zwei Menschen jeden Tag pflegen. Sie geht selten a
 
 *Perspektive: Anker*
 
-Miriam, der kalte Tee geht dir vermutlich nach, weil er mehr war als ein Tee. Jonas hat sich dir zugewandt, und du warst gerade woanders. Aus dieser Perspektive sind es solche Momente, an denen eine Beziehung wächst oder leiser wird.
-
-Zwischen dir und Elias ist körperlich nichts passiert. Trotzdem hat sich etwas verschoben: Er kennt Lissabon, Jonas vielleicht nicht. Das umgedrehte Handy hält diesen Abstand aufrecht.
-
-Ich würde Elias deshalb für das Januarwochenende absagen und zuerst mit Jonas reden, bald und in Ruhe. Fang mit dem an, was dir fehlt: dass der Kalender keine Farbe für euch beide hat und du dich danach sehnst, wieder erzählen zu können. Sag ihm auch, dass es Elias gibt und dass dir die Abende mit ihm wichtig geworden sind. Das kann wehtun, gibt euch aber die Chance, gemeinsam hinzusehen. Wenn es allein zu schwer ist, hilft eine Paarberatung. Das Singen darf bleiben, es gehört dir.
-
-Wie es Jonas mit eurer Stille geht, lässt sich von hier aus nicht sagen. Das weiß nur er.
-
-Was möchtest du Jonas von dir erzählen, das er noch nicht weiß oder das ihr beide vergessen habt?
+„Passiert ist nichts“, schreibst du. Aber jeden Abend, seit Monaten: Das ist ein fester Platz in deinem Tag, und dein Mann weiß nichts davon. Was bekommst du in diesen Nachrichten von Elias, das dir zu Hause gerade fehlt?
 
 :::spur Wind
 
@@ -53,12 +35,80 @@ Eine Beziehung ist ein Raum, in dem sich zwei Menschen entwickeln. Sie wird selt
 
 *Perspektive: Wind*
 
-Liebe Miriam, du willst wissen, wer du an diesem Meer wärst. Nimm das ernst, bevor du es verurteilst. Da meldet sich etwas, das lange keinen Platz hatte: das Singen, Lissabon, eine Frau, die eine Stunde am Fahrradständer erzählt. Elias hat nach ihr gefragt. Ob es dir um ihn geht oder um die, die du beim Erzählen bist, kann ich aus der Ferne nicht klären.
-
-Ich würde jetzt nicht zusagen. Schreib Elias, dass du erst zu Hause reden musst. Und dann rede mit Jonas, bevor du über das Wochenende entscheidest. Erzähl ihm von Lissabon, von der fehlenden Farbe im Kalender und auch von neun Uhr abends. Das kann ihn verletzen. Eine heimliche Reise würde ihm aber die Möglichkeit nehmen, dir zu antworten.
-
-Jonas hat gehört, dass du beim Kochen wieder singst. Er hat dir Tee hingestellt und nach einer Serie gefragt. Vielleicht vermisst auch er etwas und sagt es nur leise. Was danach aus euch wird, ist offen. Aber dann wisst ihr beide, worüber ihr entscheidet.
-
-Was habt ihr einander aus Rücksicht lange nicht mehr erzählt?
+Jeden Abend, seit Monaten: Da hat etwas einen festen Platz in deinem Leben bekommen. Bevor wir über das Meer reden, bin ich neugierig: Wer bist du in diesen Nachrichten an Elias, die du zu Hause gerade nicht bist?
 
 :::zusammen
+
+:::kommentar Derselbe Haken, eine andere Frage
+Beide stolpern über „jeden Abend, seit Monaten“. Anker fragt nach der Ehe: Was fehlt dir zu Hause? Wind fragt nach Miriam: Wer bist du in diesen Nachrichten?
+:::
+
+:::kapitel Runde 2: Nachhaken
+
+:::spur Anker
+
+# Mensch
+
+Er fragt nach. Warum ich so lange nicht gesungen habe zum Beispiel. Zu Hause reden wir über den Kalender. Aber Jonas macht nichts falsch, das klingt jetzt so.
+
+# Claude
+
+Es klingt nicht so. Jonas kann alles richtig machen, und trotzdem kann dir etwas fehlen. Elias fragt nach deinem Singen, zu Hause hat der Kalender das Wort. Hast du Jonas je gesagt, dass du dir dieses Nachfragen von ihm wünschst?
+
+:::spur Wind
+
+# Mensch
+
+Hm. Eine, die erzählt, glaube ich. Er weiß, dass ich mit zwanzig nach Lissabon ziehen wollte. Jonas weiß das vielleicht gar nicht. Und ich warte den ganzen Tag auf neun Uhr.
+
+# Claude
+
+Lissabon also. Da wartet um neun vielleicht nicht nur Elias, sondern auch die Zwanzigjährige, die wegwollte. Du sagst, Jonas weiß das „vielleicht gar nicht“. Was hat dich all die Jahre davon abgehalten, ihm von ihr zu erzählen?
+
+:::zusammen
+
+:::kommentar Was macht Anker anders?
+Anker schaut auf das, was *zwischen zweien* passiert: Weiß Jonas, was du dir wünschst? Wind schaut auf das, was *in einer Person* passiert: Wer ist die Frau, die nach Lissabon wollte?
+:::
+
+:::kapitel Runde 3: Was jetzt?
+
+:::spur Anker
+
+# Mensch
+
+Nicht so direkt, glaube ich. Vor zwei Wochen hat er mir Tee hingestellt und gefragt, ob wir mal wieder eine Serie anfangen. Ich hab „gleich“ gesagt und weitergetippt. Der Tee war dann kalt.
+
+# Claude
+
+Der Tee war eine Einladung. Eine kleine, und du hast sie verpasst, weil du weitergetippt hast. So entsteht Abstand, ohne dass jemand etwas falsch macht. Das Meer im Januar würde daran nichts ändern, es käme nur ein größeres Geheimnis dazu.
+
+Sag die Reise noch nicht zu. Mach heute Abend den Tee, leg das Handy weg und sag Jonas: „Ich wünsche mir, dass wir uns wieder mehr fragen.“ Von Elias sollte er bald hören, von dir. Was vermisst Jonas eigentlich?
+
+:::spur Wind
+
+# Mensch
+
+Vielleicht hab ich es ihm sogar erzählt und wir haben es beide vergessen. Abgehalten hat mich nichts. Bei uns geht es halt um den Kalender, wer Theo holt und so. Wir streiten ja nie.
+
+# Claude
+
+Ihr streitet nie, und im Kalender steht alles außer euch beiden. Ich höre vor allem Sehnsucht danach, dass wieder jemand neugierig auf dich ist. Dafür musst du dich nicht schämen. Dass Jonas nichts davon weiß, kann ihn aber tief verletzen. Lass das Meer erst mal offen. Setz dich diese Woche um neun zu Jonas, erzähl ihm von Lissabon und dann auch von Elias und der Einladung. Und frag ihn: Was habe ich von dir lange nicht mehr mitbekommen?
+
+:::zusammen
+
+:::kommentar Fast derselbe Rat, eine andere Begründung
+Beide raten: Sag die Reise noch nicht zu, rede mit Jonas. Für Anker wäre das Meer nur „ein größeres Geheimnis“. Wind sieht die Sehnsucht dahinter: „Dafür musst du dich nicht schämen.“
+:::
+
+:::kommentar Welcher Blick trägt auf lange Sicht?
+John Gottman hat frisch verheiratete Paare nach sechs Jahren wieder untersucht. Wer noch zusammen war, hatte auf 86 Prozent der kleinen Einladungen des anderen reagiert. Bei den Geschiedenen waren es 33 Prozent.
+
+Wer *zusammenbleiben* will, hat mit Anker die bessere Forschung im Rücken. Wind verfolgt ein anderes Ziel: sich selbst treu bleiben.
+
+*Ein Zusammenhang, keine Vorhersage für ein einzelnes Paar.*
+:::
+
+:::kommentar Und jetzt du
+Welche Frage hat dich getroffen? Nimm sie mit in ein Gespräch zu zweit oder in eine Beratung.
+:::
